@@ -1,0 +1,137 @@
+# Sample Job Description for Testing
+
+**Company:** TechFlow Solutions
+
+**Position:** Senior Full-Stack Developer
+
+**Location:** New York, NY (Remote Available)
+
+**Salary Range:** $120,000 - $160,000
+
+---
+
+## JOB DESCRIPTION
+
+We are seeking an experienced Senior Full-Stack Developer to join our rapidly growing team at TechFlow Solutions. You will be responsible for designing and implementing scalable web applications, mentoring junior developers, and driving technical excellence across our organization.
+
+---
+
+## KEY RESPONSIBILITIES
+
+- Design and develop robust backend services using Python and FastAPI
+- Build responsive frontend applications using React and modern JavaScript
+- architect microservices and implement REST APIs
+- Implement NLP and machine learning solutions for data processing
+- Work with SQL and NoSQL databases (PostgreSQL, MongoDB, Redis)
+- Deploy applications using Docker, Kubernetes, and AWS cloud services
+- Participate in code reviews and maintain high code quality standards
+- Mentor junior developers and contribute to team growth
+- Optimize application performance and scalability
+- Collaborate with cross-functional teams including product and design
+
+---
+
+## REQUIRED QUALIFICATIONS
+
+**Must Have:**
+- 5+ years of professional software development experience
+- Strong proficiency in Python and JavaScript/TypeScript
+- Experience with FastAPI, Django, or similar backend frameworks
+- Proven expertise with React or similar frontend frameworks
+- Solid understanding of SQL and database design
+- Experience with Docker and containerization
+- Knowledge of REST APIs and microservices architecture
+- Git version control expertise
+- Bachelor's degree in Computer Science or related field (or equivalent experience)
+
+**Nice to Have:**
+- NLP experience with spaCy or BERT
+- Machine learning and scikit-learn experience
+- Cloud deployment experience with AWS, Azure, or GCP
+- Kubernetes orchestration experience
+- CI/CD pipeline experience with Jenkins or GitHub Actions
+- Experience with GraphQL
+- Agile/Scrum methodology
+- Open-source project contributions
+
+---
+
+## TECHNICAL SKILLS REQUIRED
+
+**Backend:** Python, FastAPI, Django, REST APIs, Microservices
+**Frontend:** React, JavaScript, HTML5, CSS3, Redux
+**Databases:** PostgreSQL, MongoDB, SQLite, Redis
+**Cloud & DevOps:** Docker, Kubernetes, AWS, CI/CD, Jenkins
+**Tools:** Git, Linux, Agile, Jira
+**AI/ML:** spaCy, BERT, scikit-learn, TensorFlow (preferred)
+
+---
+
+## NICE-TO-HAVE SKILLS
+
+- Experience with NLP and BERT models
+- Knowledge of Kubernetes and orchestration
+- GraphQL implementation experience
+- Cloud architecture design
+- Performance optimization expertise
+- Experience mentoring developers
+- Technical speaking or teaching experience
+
+---
+
+## WHAT WE OFFER
+
+- Competitive salary ($120k-$160k)
+- Comprehensive health insurance
+- 401(k) matching program
+- Professional development budget
+- Remote work flexibility
+- Collaborative and innovative team environment
+- Tools and resources for success
+- Career growth opportunities
+- Quarterly bonuses
+- 15 days PTO
+
+---
+
+## ABOUT THE ROLE
+
+This is a pivotal position where you'll have the opportunity to:
+- Lead technical initiatives and architectural decisions
+- Build AI-powered applications using NLP and machine learning
+- Scale infrastructure to support millions of users
+- Work with cutting-edge technologies
+- Make a direct impact on product success
+- Grow and mentor a talented engineering team
+
+---
+
+## APPLICATION INSTRUCTIONS
+
+Please submit:
+1. Resume (PDF or TXT format)
+2. Cover letter (optional but recommended)
+3. Portfolio or GitHub profile link
+4. References (upon request)
+
+---
+
+**Application Deadline:** Rolling basis (apply early for better consideration)
+
+**Equal Opportunity Statement:** TechFlow Solutions is an equal opportunity employer committed to building a diverse and inclusive team.
+
+---
+
+## APPLICATION TIPS
+
+Candidates who demonstrate expertise in:
+- Python and FastAPI
+- React and modern frontend development
+- NLP using spaCy or BERT
+- AWS or cloud deployments
+- Database optimization
+- REST API design
+
+...will be prioritized in the screening process.
+
+For questions, contact: careers@techflow.com

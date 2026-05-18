@@ -1,0 +1,130 @@
+# Sample Resume for Testing
+
+**JOHN DOE**
+123 Main Street | New York, NY 10001
+(555) 123-4567 | john.doe@email.com
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+---
+
+## PROFESSIONAL SUMMARY
+
+Experienced Full-Stack Developer with 5+ years of expertise in Python, JavaScript, and modern web technologies. Proven track record of developing scalable applications using Django, FastAPI, React, and cloud platforms. Strong background in NLP, machine learning, and database design. Passionate about building efficient, user-centered solutions.
+
+---
+
+## TECHNICAL SKILLS
+
+**Languages:** Python, JavaScript, Java, C++, SQL
+
+**Backend Frameworks:** Django, FastAPI, Express.js, Spring Boot
+
+**Frontend:** React, Vue.js, Angular, HTML5, CSS3
+
+**Databases:** PostgreSQL, MySQL, MongoDB, Redis, SQLite
+
+**Cloud & DevOps:** AWS, Azure, Docker, Kubernetes, Jenkins, Terraform
+
+**ML/AI Libraries:** TensorFlow, PyTorch, scikit-learn, spaCy, BERT, Transformers
+
+**NLP Tools:** NLTK, Gensim, Hugging Face, BERT
+
+**Data Tools:** Pandas, NumPy, Matplotlib, Seaborn
+
+**Other:** Git, REST APIs, GraphQL, Linux, Docker, CI/CD
+
+---
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Full-Stack Developer | Tech Corp Inc. | New York, NY | Jan 2022 - Present
+
+- Architected and deployed scalable microservices using FastAPI and Docker, serving 10K+ users
+- Implemented BERT-based NLP pipeline for intelligent document processing, improving accuracy by 35%
+- Led development of React-based dashboard used by 500+ internal employees
+- Optimized database queries, reducing API response time by 40%
+- Mentored team of 5 junior developers on Python best practices and system design
+
+**Key Projects:**
+- Resume screening system using spaCy and semantic similarity
+- Real-time data pipeline processing 1M+ events daily with Kafka
+- Machine learning model for customer churn prediction using scikit-learn
+
+### Full-Stack Developer | StartUp Labs | San Francisco, CA | Jun 2020 - Dec 2021
+
+- Developed full-stack web applications using Django and React
+- Implemented RESTful APIs processing 100K requests daily
+- Built PostgreSQL database schemas for complex data relationships
+- Integrated third-party APIs for payment processing and authentication
+- Deployed applications on AWS using ECS and RDS
+
+### Junior Python Developer | Dev Solutions | Boston, MA | Jul 2019 - May 2020
+
+- Developed Python backend services using Flask and FastAPI
+- Worked with SQL and MongoDB databases
+- Participated in Agile development cycle with 2-week sprints
+- Fixed bugs and improved code quality through code reviews
+
+---
+
+## EDUCATION
+
+**Bachelor of Science in Computer Science**
+University of California | Graduation: May 2019 | GPA: 3.8/4.0
+
+**Relevant Coursework:**
+- Machine Learning & Natural Language Processing
+- Database Design
+- Data Structures & Algorithms
+- Web Development
+
+**Certifications:**
+- AWS Certified Solutions Architect - Associate (2021)
+- Google Cloud Professional Data Engineer (2022)
+
+---
+
+## NOTABLE PROJECTS
+
+### AI Resume Screener (GitHub: github.com/johndoe/resume-screener)
+- Built end-to-end resume screening system using spaCy and BERT
+- Achieved 90% accuracy in skill extraction
+- Frontend built with React, backend with FastAPI and SQLite
+- Skills: Python, spaCy, BERT, FastAPI, React.js, SQLite
+
+### Real-Time Analytics Dashboard
+- Created interactive dashboard for real-time data visualization
+- Processed 5M+ data points using Pandas and NumPy
+- Used Matplotlib and Seaborn for visualization
+- Skills: Python, React, PostgreSQL, Data visualization
+
+### E-Commerce Platform
+- Developed full-stack platform handling $2M+ annual transactions
+- Built microservices architecture with 20+ APIs
+- Implemented CI/CD pipeline with Jenkins and Docker
+- Skills: Django, React, PostgreSQL, Docker, AWS
+
+---
+
+## LANGUAGES
+
+- English: Native
+- Spanish: Fluent
+- French: Intermediate
+
+---
+
+## AWARDS & ACHIEVEMENTS
+
+- Employee of the Year 2021 - Tech Corp Inc.
+- Top Open Source Contributor (2020-2021) - 500+ GitHub stars
+- Speaker at Python Conference 2022 on "NLP at Scale"
+
+---
+
+## ADDITIONAL INFORMATION
+
+- Active contributor to open-source projects
+- Speaker at tech conferences
+- Mentors junior developers
+- Always eager to learn new technologies
